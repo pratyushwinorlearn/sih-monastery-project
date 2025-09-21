@@ -1,0 +1,7 @@
+Flask
+Flask-SQLAlchemy
+Flask-CORS
+psycopg2-binary
+boto3
+sentence-transformers
+chromadb
